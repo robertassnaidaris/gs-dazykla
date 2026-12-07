@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_gen/
+
+Sitemap: https://dazykla.geleziniai-sprendimai.lt/sitemap.xml
