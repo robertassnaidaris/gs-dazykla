@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Miltelinis dažymas Vilniuje · kaina iš karto | GS Dažykla</title>
-<meta name="description" content="Miltelinis dažymas, smėliavimas ir gruntavimas bet kuria RAL spalva Avižieniuose prie Vilniaus. Įveskite matmenis ir orientacinę kainą pamatysite iš karto.">
+<meta name="description" content="Miltelinis dažymas ir miltelinis gruntavimas bet kuria RAL spalva Avižieniuose prie Vilniaus. Įveskite matmenis ir orientacinę kainą pamatysite iš karto.">
 <meta property="og:title" content="GS Dažykla · miltelinis dažymas Vilniuje">
-<meta property="og:description" content="Smėliavimas, gruntas ir miltelinis dažymas RAL spalvomis. Orientacinė kaina internete per minutę.">
+<meta property="og:description" content="Miltelinis gruntas ir miltelinis dažymas RAL spalvomis. Orientacinė kaina internete per minutę.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#16181b">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"GS Dažykla (MB „Geležiniai sprendimai“)","description":"Miltelinis dažymas, smėliavimas ir gruntavimas","telephone":"+37063947961","email":"info@geleziniai-sprendimai.lt","url":"https://www.geleziniai-sprendimai.lt","address":{"@type":"PostalAddress","streetAddress":"Klevų g. 10","addressLocality":"Avižienių k., Vilniaus r.","postalCode":"LT-14192","addressCountry":"LT"},"areaServed":"Vilnius"}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"GS Dažykla (MB „Geležiniai sprendimai“)","description":"Miltelinis dažymas ir miltelinis gruntavimas","telephone":"+37063947961","email":"info@geleziniai-sprendimai.lt","url":"https://www.geleziniai-sprendimai.lt","address":{"@type":"PostalAddress","streetAddress":"Klevų g. 10","addressLocality":"Avižienių k., Vilniaus r.","postalCode":"LT-14192","addressCountry":"LT"},"areaServed":"Vilnius"}
 </script>
 <style>
 :root{
@@ -222,6 +222,20 @@ form textarea:focus{border-color:var(--cta);outline:none}
 .ok{display:none;padding:32px;border:1px solid var(--cta);border-radius:4px}
 .ok h3{margin-bottom:8px}
 
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;margin-top:48px}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:3px;cursor:zoom-in;background:var(--paper-2)}
+.gal figure.w{grid-column:span 2}.gal figure.t{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.25,.46,.45,.94)}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:32px 14px 12px;font-size:14px;color:#f3f1ed;background:linear-gradient(transparent,rgba(14,16,18,.82))}
+@media(max-width:800px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.gal figure.w{grid-column:span 2}}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(10,11,12,.94);display:none;align-items:center;justify-content:center;padding:24px}
+.lb.on{display:flex}.lb img{max-height:86vh;max-width:100%;border-radius:2px}
+.lb p{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:var(--on-dk);margin:0}
+.lb button{position:absolute;top:12px;right:16px;background:none;border:0;color:#fff;font-size:40px;cursor:pointer;width:56px;height:56px}
+
 /* footer */
 footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-size:15px}
 .ft{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
@@ -261,6 +275,7 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
     </a>
     <nav class="nav" aria-label="Pagrindinis meniu">
       <a href="#paslaugos">Paslaugos</a>
+      <a href="#galerija">Darbai</a>
       <a href="#skaiciuokle">Kaina</a>
       <a href="#ral">RAL spalvos</a>
       <a href="#duk">DUK</a>
@@ -277,7 +292,7 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
     <div class="rv">
       <p class="eyebrow">Miltelinis dažymas · Avižieniai, prie Vilniaus</p>
       <h1>Dažome metalą. <span class="c">Kainą matote</span> iš karto.</h1>
-      <p class="sub">Smėliavimas, gruntas ir miltelinis dažymas bet kuria RAL spalva vienoje vietoje. Įveskite matmenis ir orientacinę kainą pamatysite per minutę.</p>
+      <p class="sub">Miltelinis gruntas ir miltelinis dažymas bet kuria RAL spalva. Įveskite matmenis ir orientacinę kainą pamatysite per minutę.</p>
       <div class="hero-ctas">
         <a class="btn btn-cta" href="#skaiciuokle">Paskaičiuoti mano kainą →</a>
         <a class="btn btn-ghost" href="tel:+37063947961">Paskambinti</a>
@@ -301,7 +316,7 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
   <div class="wrap">
     <div class="hero-facts">
       <div><b>RAL katalogas</b>matinė, blizgi, struktūrinė</div>
-      <div><b>Smėliavimas</b>rūdys ir sena danga nuimamos</div>
+      <div><b>Miltelinis gruntas</b>dvisluoksnė apsauga lauke</div>
       <div><b>Gamyba + dažymas</b>vienoje vietoje</div>
       <div><b>Kaina internete</b>be PVM ir su PVM</div>
     </div>
@@ -309,8 +324,8 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
 </section>
 
 <div class="marq" aria-hidden="true"><div class="marq-in">
-  <span>Turėklai</span><span>Tvoros</span><span>Vartai</span><span>Laiptai</span><span>Ratlankiai</span><span>Lauko baldai</span><span>Lakštinės detalės</span><span>Stoginės</span><span>Kronšteinai</span>
-  <span>Turėklai</span><span>Tvoros</span><span>Vartai</span><span>Laiptai</span><span>Ratlankiai</span><span>Lauko baldai</span><span>Lakštinės detalės</span><span>Stoginės</span><span>Kronšteinai</span>
+  <span>Turėklai</span><span>Tvoros</span><span>Vartai</span><span>Laiptai</span><span>Kopėčios</span><span>Lauko baldai</span><span>Lakštinės detalės</span><span>Stoginės</span><span>Kronšteinai</span>
+  <span>Turėklai</span><span>Tvoros</span><span>Vartai</span><span>Laiptai</span><span>Kopėčios</span><span>Lauko baldai</span><span>Lakštinės detalės</span><span>Stoginės</span><span>Kronšteinai</span>
 </div></div>
 
 <!-- SERVICES -->
@@ -321,14 +336,32 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
       <p class="lead">Kainas rodome atvirai, nes norime, kad jas žinotumėte dar prieš skambindami. Galutinę kainą patvirtiname pamatę gaminį arba jo nuotrauką.</p>
     </div>
     <div class="svc-list">
-      <div class="svc rv"><span class="n">01</span><h3>Miltelinis dažymas</h3><p>Poliesterio milteliai lauko ir vidaus gaminiams. Danga kepama krosnyje, todėl laikosi tvirčiau ir ilgiau nei skystieji dažai.</p><div class="price" data-p="dazymas"></div></div>
-      <div class="svc rv"><span class="n">02</span><h3>Smėliavimas</h3><p>Abrazyvinis valymas iki švaraus metalo: nuimame rūdis, okalines ir seną dažų sluoksnį. Būtinas senam ar surūdijusiam gaminiui.</p><div class="price" data-p="smeliavimas"></div></div>
-      <div class="svc rv"><span class="n">03</span><h3>Gruntas</h3><p>Antikorozinis gruntas po dažais. Rekomenduojame visiems lauko gaminiams ir cinkuotam metalui, kad danga nesilupintų.</p><div class="price" data-p="gruntas"></div></div>
-      <div class="svc rv"><span class="n">04</span><h3>Ratlankiai</h3><p>Smėliavimas ir dažymas pasirinkta spalva. Prieš atveždami nuimkite padangas, ventilius ir slėgio daviklius.</p><div class="price" data-p="ratlankis"></div></div>
-      <div class="svc rv"><span class="n">05</span><h3>Gamyba + dažymas</h3><p>Neturite gaminio? Patys pagaminame turėklus, tvoras, vartus ar laiptus ir nudažome. Viskas vieno rangovo atsakomybe.</p><div class="price"><small>kaina pagal brėžinį</small>Individuali</div></div>
+      <div class="svc rv"><span class="n">01</span><h3>Miltelinis dažymas</h3><p>Milteliniai dažai lauko ir vidaus gaminiams. Danga kepama krosnyje, todėl laikosi tvirčiau ir ilgiau nei skystieji dažai.</p><div class="price" data-p="dazymas"></div></div>
+      <div class="svc rv"><span class="n">02</span><h3>Miltelinis gruntas</h3><p>Antikorozinis miltelinis gruntas po spalviniu sluoksniu. Rekomenduojame lauko gaminiams ir cinkuotam metalui, kad danga nesilupintų.</p><div class="price" data-p="gruntas"></div></div>
+      <div class="svc rv"><span class="n">03</span><h3>Struktūrinės ir metalik dangos</h3><p>Šiurkštus „smėlio“ paviršius, kuris paslepia siūles, arba metalo efekto milteliai dekoratyviniams gaminiams.</p><div class="price" data-p="specSpalva"></div></div>
+      <div class="svc rv"><span class="n">04</span><h3>Gamyba + dažymas</h3><p>Neturite gaminio? Patys pagaminame turėklus, tvoras, vartus ar laiptus ir nudažome. Viskas vieno rangovo atsakomybe.</p><div class="price"><small>kaina pagal brėžinį</small>Individuali</div></div>
     </div>
   </div>
 </section>
+
+<!-- GALLERY -->
+<section id="galerija" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv"><p class="eyebrow">Mūsų darbai</p><h2>Mūsų darbai objektuose</h2>
+    <p class="lead">Turėklai, laiptai ir kiti metalo gaminiai, kuriuos atlikome. Paspauskite nuotrauką, kad padidintumėte.</p></div>
+    <div class="gal">
+      <figure class="w rv"><img src="foto/turekliai-balti.jpg" alt="Dekoratyviniai balkonų turėklai, balta" loading="lazy"><figcaption>Dekoratyviniai balkonų turėklai, balta</figcaption></figure>
+      <figure class="t rv"><img src="foto/laiptai-antracitas.jpg" alt="Lauko laiptai, antracito pilka" loading="lazy"><figcaption>Lauko laiptai, antracito pilka</figcaption></figure>
+      <figure class="t rv"><img src="foto/pandusas-juodas.jpg" alt="Pandusų turėklai, juoda" loading="lazy"><figcaption>Pandusų turėklai, juoda</figcaption></figure>
+      <figure class=" rv"><img src="foto/turekliai-rastas.jpg" alt="Balkonų turėklai su raštu" loading="lazy"><figcaption>Balkonų turėklai su raštu</figcaption></figure>
+      <figure class=" rv"><img src="foto/lempos-tinklas.jpg" alt="Tinklinės lempos interjerui" loading="lazy"><figcaption>Tinklinės lempos interjerui</figcaption></figure>
+      <figure class=" rv"><img src="foto/laiptai-lauko.jpg" alt="Lauko laiptai po stogu" loading="lazy"><figcaption>Lauko laiptai po stogu</figcaption></figure>
+      <figure class=" rv"><img src="foto/kopecios-baltos.jpg" alt="Vidaus kopėčios, balta" loading="lazy"><figcaption>Vidaus kopėčios, balta</figcaption></figure>
+      <figure class="w rv"><img src="foto/balkonai-fasadas.jpg" alt="Turėklai daugiabučio balkonuose" loading="lazy"><figcaption>Turėklai daugiabučio balkonuose</figcaption></figure>
+    </div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Nuotrauka"><button type="button" aria-label="Uždaryti">×</button><img alt=""><p></p></div>
 
 <!-- CALCULATOR -->
 <section class="calc dark" id="skaiciuokle">
@@ -351,10 +384,10 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
           <p class="formula" id="formula"></p>
         </div>
         <div class="step">
-          <div class="step-t"><i>3</i>Paruošimas</div>
+          <div class="step-t"><i>3</i>Gruntas</div>
           <div class="opts">
-            <label class="chk"><input type="checkbox" id="oSand"><span><b>Smėliavimas</b><small>Gaminys surūdijęs arba su sena danga</small></span></label>
-            <label class="chk"><input type="checkbox" id="oPrimer" checked><span><b>Antikorozinis gruntas</b><small>Rekomenduojame lauko gaminiams ir cinkuotam metalui</small></span></label>
+            <label class="chk"><input type="checkbox" id="oPrimer" checked><span><b>Miltelinis gruntas</b><small>Rekomenduojame lauko gaminiams ir cinkuotam metalui</small></span></label>
+            <p class="formula" style="margin:4px 0 0">Smėliavimo nedarome: gaminys turi būti be rūdžių ir senų dažų.</p>
           </div>
         </div>
         <div class="step">
@@ -405,7 +438,7 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
     <div class="gloss rv">
       <div><h3>Matinė</h3><p>Neatspindi šviesos, maskuoja smulkius paviršiaus nelygumus. Dažniausias pasirinkimas turėklams ir tvoroms.</p></div>
       <div><h3>Pusiau matinė</h3><p>Švelnus blizgesys, lengvai valoma. Tinka lauko baldams ir interjero detalėms.</p></div>
-      <div><h3>Blizgi</h3><p>Ryški, gilios spalvos danga. Ratlankiai, dekoratyvinės detalės.</p></div>
+      <div><h3>Blizgi</h3><p>Ryški, gilios spalvos danga dekoratyvinėms ir interjero detalėms.</p></div>
       <div><h3>Struktūrinė</h3><p>Šiurkštus, „smėlio“ tipo paviršius, kuris paslepia suvirinimo siūles ir įbrėžimus.</p></div>
     </div>
   </div>
@@ -417,13 +450,13 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
     <div class="rv">
       <p class="eyebrow">Procesas</p>
       <h2>Kas vyksta su jūsų gaminiu</h2>
-      <p class="lead">Danga laikosi tiek, kiek gerai paruoštas paviršius. Todėl paruošimui skiriame daugiausia laiko.</p>
+      <p class="lead">Danga laikosi tiek, kiek gerai paruoštas paviršius. Todėl atvežtas gaminys turi būti švarus, be rūdžių ir senų dažų.</p>
     </div>
     <ol class="proc">
       <li class="rv"><h3>Apžiūra</h3><p>Įvertiname būklę, susitariame dėl spalvos ir pažymime vietas, kurių nedažome (sriegiai, sandūros).</p></li>
-      <li class="rv"><h3>Smėliavimas</h3><p>Nuimame rūdis ir seną dangą iki švaraus metalo. Nauji gaminiai šį žingsnį praleidžia.</p></li>
       <li class="rv"><h3>Nuriebalinimas</h3><p>Pašaliname alyvą ir nešvarumus, kad milteliai sukibtų su metalu.</p></li>
-      <li class="rv"><h3>Gruntas ir dažai</h3><p>Elektrostatiškai užpurškiame antikorozinį gruntą ir spalvinį sluoksnį.</p></li>
+      <li class="rv"><h3>Miltelinis gruntas</h3><p>Elektrostatiškai užpurškiame antikorozinį miltelinį gruntą.</p></li>
+      <li class="rv"><h3>Miltelinis dažymas</h3><p>Užpurškiame spalvinį sluoksnį pasirinkta RAL spalva.</p></li>
       <li class="rv"><h3>Kepimas</h3><p>Krosnyje danga išsilydo ir sukietėja. Atvėsusį gaminį tikriname ir supakuojame.</p></li>
     </ol>
   </div>
@@ -440,7 +473,7 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
       <div><h3>Turėklai</h3><p>Balkonų, laiptų ir terasų turėklai, porankiai.</p></div>
       <div><h3>Tvoros ir vartai</h3><p>Segmentai, stulpai, varteliai, stumdomi vartai.</p></div>
       <div><h3>Laiptai</h3><p>Lauko ir vidaus laiptai, kosoūrai, pakopos.</p></div>
-      <div><h3>Ratlankiai</h3><p>Automobilių, motociklų ir kvadraciklų ratlankiai.</p></div>
+      <div><h3>Kopėčios ir pandusai</h3><p>Lauko ir vidaus kopėčios, pandusų turėklai.</p></div>
       <div><h3>Lauko baldai</h3><p>Stalų rėmai, suolai, ugniakurai, gėlių dėžės.</p></div>
       <div><h3>Lakštinės detalės</h3><p>Lazeriu pjautos plokštės, korpusai, skydai.</p></div>
       <div><h3>Konstrukcijos</h3><p>Stoginių rėmai, kronšteinai, sijos.</p></div>
@@ -461,11 +494,11 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
         <tr><th>Standartinis terminas</th><td><span class="tbc">[_ d. d.]</span></td></tr>
         <tr><th>Skubus terminas</th><td><span class="tbc">[_ d. d.]</span>, +<span data-p="skubuPct"></span> %</td></tr>
         <tr><th>Minimalus užsakymas</th><td data-p="minimalus"></td></tr>
-        <tr><th>Dangos storis</th><td>~60–120 µm</td></tr>
-      </table>
+              </table>
       <div class="warn">
         <b>Prieš atveždami</b>
         <ul>
+          <li>Gaminys turi būti švarus, be rūdžių, okalinių ir senų dažų. Smėliavimo nedarome.</li>
           <li>Gaminyje turi būti skylė ar vieta pakabinti.</li>
           <li>Pažymėkite sriegius ir sandūras, kurių nedažyti.</li>
           <li>Nuimkite gumines, plastikines ir medines dalis: krosnyje jos neatlaikys karščio.</li>
@@ -481,8 +514,7 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
         <tr><th>Lakštas, plokštė, vartai su užpildu</th><td>ilgis × plotis × 2 pusės</td></tr>
         <tr><th>Vamzdis, profilis</th><td>perimetras × ilgis</td></tr>
         <tr><th>Smulki detalė</th><td>min. 0,15 m² už vnt.</td></tr>
-        <tr><th>Ratlankis</th><td>kaina už vnt.</td></tr>
-        <tr><th>Sudėtingos erdvinės formos</th><td>įvertiname pamatę</td></tr>
+                <tr><th>Sudėtingos erdvinės formos</th><td>įvertiname pamatę</td></tr>
       </table>
     </div>
   </div>
@@ -502,8 +534,8 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
     <h2>Dažniausi klausimai</h2>
     <div class="faq">
       <details><summary>Kuo miltelinis dažymas geresnis už paprastus dažus?</summary><p>Milteliai kepami krosnyje, todėl susidaro storesnė ir kietesnė danga. Ji geriau atlaiko smūgius, įbrėžimus ir orą, nebėga ir neturi tirpiklių.</p></details>
-      <details><summary>Ar būtina smėliuoti?</summary><p>Naujam, švariam metalui smėliavimo nereikia, užtenka nuriebalinimo. Jei gaminys surūdijęs arba jau dažytas, sena danga turi būti nuimta, kitaip nauja danga laikysis tik tiek, kiek laikosi senoji.</p></details>
-      <details><summary>Ar galima dažyti cinkuotą metalą?</summary><p>Taip. Cinkuotą paviršių paruošiame ir dengiame gruntu, kad danga nesilupintų. Ši sistema lauke tarnauja ilgiausiai.</p></details>
+      <details><summary>Ar dažote surūdijusius ar jau dažytus gaminius?</summary><p>Smėliavimo nedarome. Rūdis ir seną dangą reikia nuimti prieš atvežant, pavyzdžiui, smėliavimo įmonėje, kitaip nauja danga laikysis tik tiek, kiek laikosi senoji. Naujus gaminius tik nuriebaliname.</p></details>
+      <details><summary>Ar galima dažyti cinkuotą metalą?</summary><p>Taip. Cinkuotą paviršių dengiame milteliniu gruntu, o ant jo dažome spalviniu sluoksniu, kad danga nesilupintų. Ši sistema lauke tarnauja ilgiausiai.</p></details>
       <details><summary>Kiek tikslesnė bus galutinė kaina?</summary><p>Skaičiuoklė rodo orientacinę kainą pagal plotą. Galutinė gali skirtis, jei gaminys sudėtingos formos, turi daug smulkių detalių arba jį reikia papildomai maskuoti. Kainą patvirtiname prieš pradėdami darbą.</p></details>
       <details><summary>Ar dažote vieną detalę?</summary><p>Taip, bet galioja minimalus užsakymas, nes kiekvienas krosnies ciklas turi savo kainą. Kelias smulkias detales verta atvežti kartu.</p></details>
       <details><summary>Ar galite paimti ir pristatyti gaminį?</summary><p>Taip, galime susitarti dėl transporto Vilniuje ir aplink. Kaina priklauso nuo gaminio dydžio ir atstumo.</p></details>
@@ -534,7 +566,7 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
           <div class="f"><label for="qName">Vardas</label><input id="qName" name="name" required autocomplete="name"></div>
           <div class="f"><label for="qPhone">Telefonas arba el. paštas</label><input id="qPhone" name="contact" required autocomplete="tel"></div>
         </div>
-        <div class="f"><label for="qMsg">Ką reikia nudažyti?</label><textarea id="qMsg" name="message" placeholder="Pvz.: 4 tvoros segmentai 2,5 × 1,5 m, surūdiję, RAL 7016 matinė"></textarea></div>
+        <div class="f"><label for="qMsg">Ką reikia nudažyti?</label><textarea id="qMsg" name="message" placeholder="Pvz.: 4 tvoros segmentai 2,5 × 1,5 m, nauji, RAL 7016 matinė"></textarea></div>
         <label class="file">Prisekite nuotrauką ar brėžinį (iki 10 MB)<input type="file" name="attachment" accept="image/*,.pdf,.dwg,.dxf"></label>
         <button class="btn btn-cta" type="submit" style="width:100%;justify-content:center">Gauti mano kainą →</button>
         <p class="note">Siųsdami sutinkate, kad jūsų duomenis naudotume tik atsakyti į šią užklausą. <a href="privatumas.html">Privatumo politika</a></p>
@@ -550,7 +582,7 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
     <div class="ft">
       <div><a class="logo" href="#top" style="color:var(--on-dk);margin-bottom:16px"><span class="logo-mark"><i></i></span><span><b>GS Dažykla</b></span></a>
         <p style="max-width:36ch;margin:0">Miltelinio dažymo dažykla prie Vilniaus. Dalis MB „Geležiniai sprendimai“, kuri taip pat gamina turėklus, tvoras ir laiptus.</p></div>
-      <div><h4>Paslaugos</h4><a href="#paslaugos">Miltelinis dažymas</a><a href="#paslaugos">Smėliavimas</a><a href="#paslaugos">Ratlankiai</a><a href="https://www.geleziniai-sprendimai.lt">Metalo gaminiai</a></div>
+      <div><h4>Paslaugos</h4><a href="#paslaugos">Miltelinis dažymas</a><a href="#paslaugos">Miltelinis gruntas</a><a href="#galerija">Mūsų darbai</a><a href="https://www.geleziniai-sprendimai.lt">Metalo gaminiai</a></div>
       <div><h4>Informacija</h4><a href="#skaiciuokle">Kainos skaičiuoklė</a><a href="#ral">RAL spalvos</a><a href="#reikalavimai">Reikalavimai</a><a href="#duk">DUK</a></div>
       <div><h4>Kontaktai</h4><a href="tel:+37063947961">+370 639 47961</a><a href="mailto:info@geleziniai-sprendimai.lt">info@geleziniai-sprendimai.lt</a><a href="#kontaktai">Klevų g. 10, Avižieniai</a></div>
     </div>
@@ -567,10 +599,8 @@ footer{background:#0e1012;color:var(--on-dk-muted);padding:64px 0 100px;font-siz
 /* ====== KAINŲ NUSTATYMAI: keiskite čia ====== */
 const KAINOS = {
   dazymas: 10,      // €/m², 1 spalvos sluoksnis, standartinė RAL
-  gruntas: 4,       // €/m²
-  smeliavimas: 6,   // €/m²
+  gruntas: 4,       // €/m², miltelinis gruntas
   specSpalva: 3,    // €/m² priedas: struktūrinė, metalik, ne katalogo
-  ratlankis: 45,    // €/vnt. su smėliavimu
   skubuPct: 30,     // % priedas už skubų terminą
   minimalus: 50,    // € minimali užsakymo suma
   pvm: 21           // %
@@ -601,7 +631,6 @@ const TYPES = {
   lak:  {n:"Lakštas, vartai", d:"vientisas užpildas", f:[["L","Ilgis, m",2],["W","Plotis, m",1],["Q","Kiekis, vnt.",1]], a:v=>v.L*v.W*2*v.Q, t:v=>`${num(v.L)} × ${num(v.W)} m × 2 pusės × ${v.Q} vnt.`},
   pro:  {n:"Vamzdis, profilis", d:"pvz. 40×40", f:[["P","Perimetras, mm",160],["L","Ilgis, m",6],["Q","Kiekis, vnt.",1]], a:v=>v.P/1000*v.L*v.Q, t:v=>`${v.P} mm × ${num(v.L)} m × ${v.Q} vnt.`},
   sml:  {n:"Smulkios detalės", d:"kronšteinai, laikikliai", f:[["Q","Kiekis, vnt.",10]], a:v=>Math.max(.15,0)*v.Q, t:v=>`0,15 m² × ${v.Q} vnt.`},
-  rat:  {n:"Ratlankiai", d:"kaina už vnt.", f:[["Q","Kiekis, vnt.",4]], a:()=>0, t:v=>`${v.Q} vnt.`, pcs:true},
   m2:   {n:"Žinau plotą", d:"įvesiu m²", f:[["A","Plotas, m²",5]], a:v=>v.A, t:v=>`įvesta ${num(v.A)} m²`}
 };
 
@@ -615,7 +644,7 @@ document.querySelectorAll("[data-p]").forEach(el=>{
   const k=el.dataset.p, v=KAINOS[k];
   if(k==="skubuPct"){el.textContent=v;return}
   if(k==="minimalus"){el.textContent=eur(v)+" be PVM";return}
-  const unit=k==="ratlankis"?"€/vnt.":"€/m²";
+  const unit=k==="specSpalva"?"€/m² priedas":"€/m²";
   el.textContent="";const s=document.createElement("small");s.textContent="nuo, be PVM";el.append(s,document.createTextNode(v+" "+unit));
 });
 $("#yr").textContent=new Date().getFullYear();
@@ -655,14 +684,13 @@ function buildFields(){
     const i=document.createElement("input");i.id="v"+id;i.type="number";i.min="0";i.step="any";i.inputMode="decimal";i.value=def;
     i.addEventListener("input",calc);d.append(l,i);w.append(d);
   });
-  $("#oSand").checked = type==="rat" ? true : $("#oSand").checked;
 }
 /* ral select */
 const sel=$("#cRal");
 RAL.forEach((c,i)=>{const o=document.createElement("option");o.value=i;o.textContent=`RAL ${c[0]} · ${c[1]}`;sel.append(o)});
 sel.value=ralIdx;
 sel.addEventListener("change",()=>{ralIdx=+sel.value;calc()});
-["#oSand","#oPrimer","#cFin","#cTerm"].forEach(s=>$(s).addEventListener("change",calc));
+["#oPrimer","#cFin","#cTerm"].forEach(s=>$(s).addEventListener("change",calc));
 
 /* ral grid */
 const grid=$("#ralGrid");
@@ -681,17 +709,13 @@ function calc(){
   const T=TYPES[type], v={};
   T.f.forEach(([id])=>{v[id]=Math.max(0,parseFloat(($("#v"+id)||{}).value)||0)});
   const area=Math.round(T.a(v)*100)/100;
-  const sand=$("#oSand").checked, prim=$("#oPrimer").checked, spec=$("#cFin").value==="spec", fast=$("#cTerm").value==="fast";
+  const prim=$("#oPrimer").checked, spec=$("#cFin").value==="spec", fast=$("#cTerm").value==="fast";
   const rows=$("#rows");rows.textContent="";
   let sum=0;
-  if(T.pcs){
-    const p=v.Q*KAINOS.ratlankis;sum+=p;rows.append(row(`Ratlankiai ${v.Q} vnt. × ${KAINOS.ratlankis} €`,eur(p)));
-    $("#formula").textContent="Ratlankiams kaina skaičiuojama už vienetą, smėliavimas įskaičiuotas.";
-  }else{
+  {
     $("#formula").textContent=`Plotas: ${T.t(v)} = ${num(area)} m²`;
     const add=(lab,rate)=>{const p=area*rate;sum+=p;rows.append(row(`${lab} ${num(area)} m² × ${rate} €`,eur(Math.round(p*100)/100)))};
-    if(sand)add("Smėliavimas",KAINOS.smeliavimas);
-    if(prim)add("Gruntas",KAINOS.gruntas);
+    if(prim)add("Miltelinis gruntas",KAINOS.gruntas);
     add("Dažymas",KAINOS.dazymas);
     if(spec)add("Spec. danga",KAINOS.specSpalva);
   }
@@ -701,11 +725,11 @@ function calc(){
   $("#tot").textContent=eur(total);
   $("#totVat").textContent=`Su PVM: ${eur(Math.round(total*(1+KAINOS.pvm/100)*100)/100)}`;
   const c=RAL[ralIdx];$("#cSw").style.background=c[2];prevG.style.fill=c[2];
-  last={tipas:T.n,matmenys:T.pcs?`${v.Q} vnt.`:`${T.t(v)} = ${num(area)} m²`,smel:sand,gruntas:prim,spalva:`RAL ${c[0]} ${c[1]}${spec?" (spec. danga)":""}`,terminas:fast?"skubus":"standartinis",kaina:eur(total)};
+  last={tipas:T.n,matmenys:T.pcs?`${v.Q} vnt.`:`${T.t(v)} = ${num(area)} m²`,gruntas:prim,spalva:`RAL ${c[0]} ${c[1]}${spec?" (spec. danga)":""}`,terminas:fast?"skubus":"standartinis",kaina:eur(total)};
 }
 
 $("#sendCalc").addEventListener("click",()=>{
-  $("#qMsg").value=`Skaičiuoklės rezultatas:\n• Gaminys: ${last.tipas}\n• Matmenys: ${last.matmenys}\n• Smėliavimas: ${last.smel?"taip":"ne"}, gruntas: ${last.gruntas?"taip":"ne"}\n• Spalva: ${last.spalva}\n• Terminas: ${last.terminas}\n• Orientacinė kaina: ${last.kaina} be PVM\n\nPapildoma informacija: `;
+  $("#qMsg").value=`Skaičiuoklės rezultatas:\n• Gaminys: ${last.tipas}\n• Matmenys: ${last.matmenys}\n• Miltelinis gruntas: ${last.gruntas?"taip":"ne"}\n• Spalva: ${last.spalva}\n• Terminas: ${last.terminas}\n• Orientacinė kaina: ${last.kaina} be PVM\n\nPapildoma informacija: `;
   setTimeout(()=>$("#qName").focus({preventScroll:true}),700);
 });
 
@@ -723,6 +747,12 @@ $("#qform").addEventListener("submit",async e=>{
   }
   f.style.display="none";$("#qok").style.display="block";
 });
+
+
+/* lightbox */
+const lb=$("#lb"),lbi=lb.querySelector("img"),lbp=lb.querySelector("p");
+document.querySelectorAll(".gal figure").forEach(f=>{f.tabIndex=0;const open=()=>{const i=f.querySelector("img");lbi.src=i.src;lbi.alt=i.alt;lbp.textContent=i.alt;lb.classList.add("on");lb.querySelector("button").focus()};f.addEventListener("click",open);f.addEventListener("keydown",e=>{if(e.key==="Enter")open()})});
+const lbClose=()=>lb.classList.remove("on");lb.addEventListener("click",e=>{if(e.target!==lbi)lbClose()});addEventListener("keydown",e=>{if(e.key==="Escape")lbClose()});
 
 /* header + reveal */
 const hdr=$("#hdr");addEventListener("scroll",()=>hdr.classList.toggle("scrolled",scrollY>40),{passive:true});
