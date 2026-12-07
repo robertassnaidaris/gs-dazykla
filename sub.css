@@ -1,16 +1,17 @@
 :root{--ink:#16181b;--ink-3:#2a2e33;--paper:#f4f2ee;--card:#fbfaf8;--text:#1d1f22;--muted:#5d6168;--line:#d8d4cc;--on-dk:#eeece8;--on-dk-muted:#a3a7ad;--cta:#e5541f;--cta-hi:#f06a37;--display:'Big Shoulders Display',Impact,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif}
 *{box-sizing:border-box}body{margin:0;font-family:var(--body);font-size:17px;line-height:1.65;color:var(--text);background:var(--paper)}
 a{color:inherit}.wrap{max-width:860px;margin:0 auto;padding:0 24px}
-header{background:var(--ink);color:var(--on-dk)}header .wrap{max-width:1200px;display:flex;justify-content:space-between;align-items:center;height:72px}
+header{background:var(--paper);color:var(--text);border-bottom:1px solid var(--line)}header .wrap{max-width:1200px;display:flex;justify-content:space-between;align-items:center;height:72px}
 .logo{display:flex;gap:12px;align-items:center;text-decoration:none;font-family:var(--display);font-size:26px;font-weight:800;text-transform:uppercase}
 .logo i{width:24px;height:24px;background:var(--cta);display:block}
-header nav a{text-decoration:none;color:var(--on-dk-muted);margin-left:24px;font-size:15px}header nav a:hover{color:var(--on-dk)}
-.hero{background:var(--ink);color:var(--on-dk);padding:56px 0 72px}
-.crumbs{font-size:14px;color:var(--on-dk-muted);margin-bottom:20px}.crumbs a{text-decoration:none}
+header nav a{text-decoration:none;color:var(--muted);margin-left:24px;font-size:15px}header nav a:hover,header nav a.tel{color:var(--text)}
+.hero{background:var(--paper);color:var(--text);padding:56px 0 64px;border-bottom:1px solid var(--line)}
+main{background:#fbfaf8}
+.crumbs{font-size:14px;color:var(--muted);margin-bottom:20px}.crumbs a{text-decoration:none}
 h1,h2{font-family:var(--display);text-transform:uppercase;line-height:1.05;margin:0}
 h1{font-size:clamp(40px,7vw,76px);font-weight:900}h2{font-size:clamp(30px,4.5vw,44px);font-weight:800;margin:56px 0 16px}
 h3{font-size:20px;margin:28px 0 8px}
-.lead{font-size:20px;color:var(--on-dk-muted);margin:20px 0 32px;max-width:60ch}
+.lead{font-size:20px;color:#454950;margin:20px 0 32px;max-width:60ch}
 .btn{display:inline-block;padding:16px 28px;border-radius:3px;background:var(--cta);color:#fff;text-decoration:none;font-weight:600}.btn:hover{background:var(--cta-hi)}
 .btn.ghost{background:none;box-shadow:inset 0 0 0 1.5px currentColor;margin-left:8px}
 main{padding:24px 0 80px}main p,main li{max-width:68ch}
